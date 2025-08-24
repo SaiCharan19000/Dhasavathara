@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BharatPurana - Dashavatara</title>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+      color: #333;
+      overflow-x: hidden;
+    }
+    header, footer {
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+    }
+    header h1 {
+      font-size: 48px;
+      margin: 0;
+      font-family: 'Marcellus', serif;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.5);
+    }
+    header h2 {
+      font-size: 20px;
+      margin-top: 5px;
+      letter-spacing: 1px;
+      font-style: italic;
+      font-weight: 400;
+    }
+    .container {
+      text-align: center;
+      padding: 50px 15px;
+      animation: fadeIn 1.5s ease-in;
+    }
+    .title {
+      font-size: 40px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .subtitle {
+      font-size: 18px;
+      margin-bottom: 40px;
+      color: #555;
+      font-style: italic;
+    }
+    .avatar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      padding: 0 20px;
+    }
+    .avatar-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+    .avatar-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+    .avatar-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .avatar-card:hover img {
+      transform: scale(1.08);
+    }
+    .avatar-card p {
+      margin: 15px 0;
+      font-size: 20px;
+      font-weight: 600;
+      color: #dd2476;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 14px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BharatPurana - Dashavatara</h1>
+    <h2>Unfolding India’s Eternal Divine Truth</h2>
+  </header>
+  <div class="container">
+    <div class="title">The Ten Avatars of Vishnu</div>
+    <div class="subtitle">Where Tradition Meets Modern Storytelling</div>
+    <div class="avatar-grid">
+      <a href="#" class="avatar-card"><img src="https://www.drikpanchang.com/images/gods/chaubisa-avatara/lord-matsya/400x267/xlord_matsya.jpg.pagespeed.ic.G7RooULm8c.jpg" alt="Matsya"/><p>Matsya</p></a>
+      <a href="#" class="avatar-card"><img src="https://static.toiimg.com/thumb/imgsize-111532,msid-111791884,width-375,height-210,resizemode-75/111791884.jpg" alt="Kurma"/><p>Kurma</p></a>
+      <a href="#" class="avatar-card"><img src="https://i.pinimg.com/474x/4b/3d/29/4b3d299c5c9a5890018035e6a8a7ab24.jpg" alt="Varaha"/><p>Varaha</p></a>
+      <a href="#" class="avatar-card"><img src="https://gumlet.assettype.com/down-to-earth%2Fimport%2Flibrary%2Flarge%2F2023-03-08%2F0.70540800_1678247660_narasimha.jpg" alt="Narasimha"/><p>Narasimha</p></a>
+      <a href="#" class="avatar-card"><img src="https://www.theindianpanorama.news/wp-content/uploads/2024/09/Vamana-Jayanti.jpg" alt="Vamana"/><p>Vamana</p></a>
+      <a href="#" class="avatar-card"><img src="https://i.pinimg.com/736x/30/91/5a/30915a3caf16ac79c024561fc1ae97b1.jpg" alt="Parashurama"/><p>Parashurama</p></a>
+      <a href="#" class="avatar-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjiNBLRDziBpVgQEgs1M0n1uW1mls696t1dA&s" alt="Rama"/><p>Rama</p></a>
+      <a href="#" class="avatar-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Icv9g4XOpNXubziFtu7ZlxMY0YgIkpxzxw&s" alt="Krishna"/><p>Krishna</p></a>
+      <a href="#" class="avatar-card"><img src="https://www.drikpanchang.com/images/gods/chaubisa-avatara/lord-balarama/1080x720/lord_balarama.jpg" alt="Balarama"/><p>Balarama</p></a>
+      <a href="#" class="avatar-card"><img src="https://miro.medium.com/v2/resize:fit:1024/1*R2HOHT0Uj7ccvvSx-DoEmA.png" alt="Kalki"/><p>Kalki</p></a>
+    </div>
+  </div>
+  <footer>
+    © 2025 BharatPurana | Dashavatara | Preserving Tradition in the Digital Age
+  </footer>
+</body>
+</html>
